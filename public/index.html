@@ -14,7 +14,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>College Chronicles</title>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
 <style>
   body {
     margin: 0;
@@ -147,6 +147,8 @@
 
   .social-container {
     display: inline-flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 20px;
   }
 
@@ -218,19 +220,45 @@
     box-shadow: 0 0 15px rgba(250,126,30,0.5);
   }
 
-  .snapchat {
-    color: #fffc00; 
-    background: #fff;
+  .backloggd:hover {
+    background: #c2417c;
+    color: #fff;
+    box-shadow: 0 0 15px rgba(194,65,124,0.5);
   }
 
-  .snapchat:hover {
-    background: #fffc00; 
-    color: #000;
-    box-shadow: 0 0 15px rgba(255,252,0,0.5);
+  .letterboxd:hover {
+    background: #202830;
+    color: #fff;
+    box-shadow: 0 0 15px rgba(32,40,48,0.5);
+  }
+
+  .goodreads:hover {
+    background: #372213;
+    color: #fff;
+    box-shadow: 0 0 15px rgba(55,34,19,0.5);
+  }
+
+  .lastfm:hover {
+    background: #d51007;
+    color: #fff;
+    box-shadow: 0 0 15px rgba(213,16,7,0.5);
   }
 
   .social-link i {
     pointer-events: none;
+  }
+
+  /* Keeps the first and last labels inside the screen on phones. */
+  @media (max-width: 600px) {
+    .social-link:first-child::before {
+      left: 0;
+      transform: none;
+    }
+    .social-link:last-child::before {
+      left: auto;
+      right: 0;
+      transform: none;
+    }
   }
 </style>
 </head>
@@ -306,11 +334,20 @@
 
 <footer class="footer">
   <div class="social-container">
-    <a href="https://www.instagram.com/toba.banjo" class="social-link instagram" target="_blank" rel="noopener" data-tooltip="@toba.banjo">
-      <i class="fab fa-instagram"></i>
+    <a href="https://www.instagram.com/toba.banjo" class="social-link instagram" target="_blank" rel="noopener" data-tooltip="@toba.banjo" aria-label="Instagram: @toba.banjo">
+      <i class="fab fa-instagram" aria-hidden="true"></i>
     </a>
-    <a href="https://www.snapchat.com/add/tobabanjo" class="social-link snapchat" target="_blank" rel="noopener" data-tooltip="tobabanjo">
-      <i class="fab fa-snapchat-ghost"></i>
+    <a href="https://backloggd.com/u/teebeeYT/" class="social-link backloggd" target="_blank" rel="noopener" data-tooltip="Backloggd: teebeeyt" aria-label="Backloggd: teebeeyt">
+      <i class="fas fa-gamepad" aria-hidden="true"></i>
+    </a>
+    <a href="https://letterboxd.com/teebeeyt/" class="social-link letterboxd" target="_blank" rel="noopener" data-tooltip="Letterboxd: teebeeyt" aria-label="Letterboxd: teebeeyt">
+      <i class="fab fa-letterboxd" aria-hidden="true"></i>
+    </a>
+    <a href="https://www.goodreads.com/teebeeyt" class="social-link goodreads" target="_blank" rel="noopener" data-tooltip="Goodreads: teebeeyt" aria-label="Goodreads: teebeeyt">
+      <i class="fab fa-goodreads-g" aria-hidden="true"></i>
+    </a>
+    <a href="https://www.last.fm/user/teebeeyt" class="social-link lastfm" target="_blank" rel="noopener" data-tooltip="Last.fm: teebeeyt" aria-label="Last.fm: teebeeyt">
+      <i class="fab fa-lastfm" aria-hidden="true"></i>
     </a>
   </div>
 </footer>
