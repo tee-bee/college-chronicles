@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-2YuDOmy+udZh5sCeCUbG5sCWqOCv+Kam3s6fp6fH79w='; style-src 'unsafe-inline'; img-src 'self' data:; connect-src https://api.github.com; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Author Studio | College Chronicles</title>
+<style>
+:root{--paper:#f5f4ef;--ink:#222b25;--sub:#616b62;--line:#dcded5;--green:#23563e;--hover:#e8eee7;--white:#fff;--danger:#a02525}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}h1,h2,h3,p{margin-top:0}h1,h2{font-family:Georgia,serif;font-weight:500;letter-spacing:-.035em}h1{font-size:36px;line-height:1.1}h2{font-size:26px}a{color:var(--green)}button,input,textarea{font:inherit;color:inherit}button{cursor:pointer;background:white;border:1px solid var(--line);border-radius:7px;padding:9px 14px;font-weight:600;white-space:nowrap}button:hover{background:var(--hover)}button:disabled{opacity:.5;cursor:not-allowed}button.primary{background:var(--green);border-color:var(--green);color:white}button.primary:hover{background:#153c2a}button.danger{color:var(--danger)}button.danger:hover{background:#fff1f1}button:focus-visible,input:focus-visible,textarea:focus-visible,[contenteditable]:focus-visible,a:focus-visible{outline:3px solid #94b69d;outline-offset:2px}[hidden]{display:none!important}.muted,small{color:var(--sub)}.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.grow{flex:1}.full{width:100%}.spacer{flex:1}.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.12em;font-weight:700;color:var(--green);margin-bottom:12px}.shell-header{height:70px;background:#fff;border-bottom:1px solid var(--line);padding:0 28px;display:flex;align-items:center;gap:12px}.shell-header img{width:38px;height:38px;object-fit:contain}.brand{font:600 20px Georgia,serif;letter-spacing:-.02em}.header-link{font-size:14px;text-decoration:none}.login{width:min(490px,calc(100% - 30px));margin:8vh auto 30px;background:var(--white);padding:35px;border:1px solid var(--line);border-radius:14px;box-shadow:0 8px 32px #16291c09}.login h1{font-size:38px;margin-bottom:10px}.login label,label.field-label{font-weight:650;display:block;margin:16px 0 7px}input,textarea{width:100%;padding:10px 12px;background:white;border:1px solid #cbd0c7;border-radius:7px;min-width:0}textarea{resize:vertical}details{font-size:14px;color:var(--sub);margin-top:18px}summary{font-weight:600;color:var(--green);cursor:pointer}details ol{padding-left:20px}details li{margin:8px 0}.login .primary{margin-top:14px}.login p.note{font-size:13px;color:var(--sub);margin:14px 0 0}.layout{display:grid;grid-template-columns:280px minmax(0,1fr);min-height:calc(100vh - 70px)}aside{background:#fdfdf9;border-right:1px solid var(--line);padding:24px 18px;min-width:0}aside h2{margin:22px 8px 8px;font:700 12px system-ui;text-transform:uppercase;letter-spacing:.09em;color:var(--sub)}.list{display:grid;gap:5px}.item{width:100%;text-align:left;padding:12px 10px;border-color:transparent;background:transparent;border-radius:7px;font-weight:550;white-space:normal;line-height:1.3}.item span,.item small{display:block;overflow-wrap:anywhere}.item small{font-weight:400;margin-top:4px;font-size:12px}.item.active{background:#e5ede4;border-color:#cbd7c9}.search{margin:14px 0 0;font-size:14px}.panel{padding:28px clamp(20px,4vw,64px) 48px;min-width:0;max-width:1180px;width:100%;margin:auto;align-self:start}.toolbar-top{margin-bottom:18px}.status{font-size:13px;color:var(--sub)}.document{background:#fff;border:1px solid var(--line);border-radius:12px;padding:clamp(18px,3vw,42px);box-shadow:0 4px 24px #16291c06}.document .title-input{border:none;border-bottom:1px solid var(--line);border-radius:0;padding:5px 0 12px;font:500 clamp(26px,4vw,40px)/1.15 Georgia,serif;letter-spacing:-.025em}.meta-grid{display:grid;grid-template-columns:1fr 170px;gap:18px}.cover-row{border:1px dashed #b9c4b6;border-radius:9px;padding:14px;display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:18px 0}.cover-row img{height:76px;width:105px;object-fit:cover;border-radius:6px}.cover-row label{font-size:14px;font-weight:650}.cover-row button{font-size:13px}.format{display:flex;gap:4px;align-items:center;flex-wrap:wrap;background:#f5f6f1;border:1px solid var(--line);border-radius:8px 8px 0 0;padding:7px}.format button{padding:6px 10px;border-color:transparent;background:transparent;min-width:35px;font-size:14px}.format button:hover{background:#dfe8de}.editor{padding:20px;min-height:330px;border:1px solid var(--line);border-top:0;border-radius:0 0 8px 8px;outline:0!important;overflow-wrap:anywhere;font:17px/1.75 system-ui,sans-serif}.editor:focus{border-color:#90ae98;box-shadow:0 0 0 2px #e3eee4}.editor:empty:before{content:attr(data-placeholder);color:#89948a;pointer-events:none}.editor img,.article img{display:block;max-width:100%;height:auto;margin:16px 0;border-radius:5px}.editor blockquote,.article blockquote{border-left:3px solid #8ca795;padding-left:16px;color:#48594c;margin-left:0}.editor p,.article p{margin:0 0 14px}.editor h2,.article h2{font:600 1.35em/1.3 system-ui,sans-serif;letter-spacing:normal}.editor h3,.article h3{font:600 1.15em/1.4 system-ui,sans-serif}.body-stats{font-size:13px;color:var(--sub);margin:8px 0}.bottom-controls{border-top:1px solid var(--line);margin-top:20px;padding-top:16px}.article{max-width:800px;margin:auto;overflow-wrap:anywhere;font:17px/1.8 system-ui,sans-serif;padding:10px 0}.article h1{font:600 32px/1.3 system-ui,sans-serif;letter-spacing:-.02em}.article time{display:block;color:#777;margin:0 0 24px}.article .preview-cover{max-height:480px;width:100%;object-fit:contain;object-position:left}.notice{margin:12px 0;padding:12px 16px;background:#e7eee4;border:1px solid #c6d7c6;border-radius:8px;overflow-wrap:anywhere}.notice.error{background:#fff1f0;border-color:#efc3bc;color:var(--danger)}#loginError{color:var(--danger);font-weight:550;font-size:14px;margin:12px 0 0}.empty{padding:60px 15px;text-align:center;color:var(--sub)}dialog{width:min(480px,calc(100% - 30px));border:1px solid var(--line);border-radius:12px;padding:24px;color:var(--ink);box-shadow:0 12px 44px #13221833}dialog::backdrop{background:#10251bb3}dialog h2{margin-bottom:10px}dialog p{overflow-wrap:anywhere}#actionError{color:var(--danger);font-size:14px}#busyMessage{font-size:13px;color:var(--sub)}@media(max-width:760px){.shell-header{padding:0 15px;height:62px}.shell-header img{width:32px;height:32px}.brand{font-size:17px}.layout{display:block}aside{border-right:none;border-bottom:1px solid var(--line);padding:15px}.list{display:flex;overflow:auto;gap:6px;padding-bottom:4px}.item{flex:0 0 165px;background:#fff;border:1px solid var(--line)}aside h2{margin:12px 0 7px}.panel{padding:18px 12px 30px}.meta-grid{grid-template-columns:1fr}.document{padding:17px}.toolbar-top{gap:6px}.status{width:100%}.login{margin-top:5vh;padding:24px}.header-link{font-size:12px}.editor{min-height:280px;padding:15px}.format button{padding:7px}.cover-row{padding:10px}}
+</style>
+</head>
+<body>
+<header class="shell-header"><img src="../logo.png" alt=""><div class="brand">College Chronicles</div><span class="spacer"></span><a class="header-link" href="../" target="_blank" rel="noopener noreferrer">View blog ↗</a><button id="signout" hidden>Sign out</button></header>
+<main id="login" class="login">
+<div class="eyebrow">Author studio</div>
+<h1>Welcome back, Toba.</h1>
+<p class="muted">Sign in to manage your journal.</p>
+<label for="credential">GitHub access token</label>
+<input id="credential" type="password" placeholder="github_pat_…" autocomplete="off" spellcheck="false" autocapitalize="none">
+<button id="signin" class="primary full">Open studio →</button>
+<p id="loginError" role="alert"></p>
+<details><summary>First-time setup</summary>
+<ol><li><a href="https://github.com/settings/personal-access-tokens/new?name=College%20Chronicles%20Studio&amp;contents=write" target="_blank" rel="noopener noreferrer">Create a fine-grained GitHub token ↗</a> while signed in as <b>@tee-bee</b>.</li><li>Choose a short expiration, select <b>Only select repositories</b>, and choose <b>college-chronicles</b>.</li><li>Give <b>Contents</b> <b>Read and write</b> access; keep other permissions at their defaults.</li><li>Generate the token and save it in your password manager. Paste it in this box whenever you sign in; never share it in chat.</li></ol></details>
+<p class="note">Only the owner account can open this studio. The token is sent only to GitHub and kept in memory, never in your drafts or in the repository.</p>
+</main>
+<div id="studio" class="layout" hidden>
+<aside>
+<button id="new" class="primary full">＋ New post</button>
+<input class="search" id="search" placeholder="Search posts…" aria-label="Search posts">
+<h2>Local drafts <span id="draftCount"></span></h2><div id="draftList" class="list"></div>
+<h2>Published <span id="postCount"></span></h2><div id="postList" class="list"></div>
+</aside>
+<main class="panel">
+<div class="row toolbar-top"><div id="status" role="status" class="status">Signed in as @tee-bee</div><div class="spacer"></div><button id="saveDraft">Save draft</button><button id="toggle">Preview</button><button id="publish" class="primary">Publish →</button></div>
+<div id="notice" class="notice" role="status" hidden></div>
+<section id="compose" class="document">
+<p class="eyebrow" id="kind">New post</p>
+<input id="title" class="title-input" placeholder="Post title" maxlength="160" aria-label="Post title">
+<div class="meta-grid">
+<div><label class="field-label" for="excerpt">Homepage excerpt</label><textarea id="excerpt" rows="2" maxlength="320" placeholder="Short summary (optional)"></textarea></div>
+<div><label class="field-label" for="date">Post date</label><input id="date" type="date"></div>
+</div>
+<div class="cover-row"><img id="coverPreview" hidden alt="Cover preview"><div class="grow"><label>Cover image</label><div id="coverLabel" class="muted">Optional · JPG, PNG or WebP</div></div><button id="chooseCover">Choose image</button><button id="removeCover" hidden>Remove</button><input type="file" id="coverFile" accept="image/jpeg,image/png,image/webp" hidden></div>
+<label class="field-label" for="body">Article</label>
+<div class="format" id="format" role="toolbar" aria-label="Article formatting">
+<button data-command="bold" title="Bold" aria-label="Bold"><b>B</b></button><button data-command="italic" title="Italic" aria-label="Italic"><i>I</i></button><button data-command="underline" title="Underline" aria-label="Underline"><u>U</u></button><button data-command="formatBlock" data-value="h2">H2</button><button data-command="formatBlock" data-value="h3">H3</button><button data-command="formatBlock" data-value="p">Text</button><button data-command="insertUnorderedList">• List</button><button data-command="insertOrderedList">1. List</button><button data-command="formatBlock" data-value="blockquote">Quote</button><button id="link" title="Add link">Link</button><button id="insertImage">Image</button><input type="file" id="inlineFile" accept="image/jpeg,image/png,image/webp" hidden>
+</div>
+<div id="body" class="editor" contenteditable="true" role="textbox" aria-multiline="true" aria-label="Article text" data-placeholder="Start writing your story…"></div>
+<div class="row"><span id="stats" class="body-stats">0 words</span><span class="spacer"></span><small>Drafts are stored on this browser.</small></div>
+<div class="row bottom-controls"><button id="discard">Discard draft</button><span class="spacer"></span><a id="live" target="_blank" rel="noopener noreferrer" hidden>View live ↗</a><button id="removePost" class="danger" hidden>Delete post</button></div>
+</section>
+<section id="preview" class="document" hidden><p class="eyebrow">Article preview</p><article class="article"><h1 id="previewTitle"></h1><time id="previewDate"></time><img id="previewCover" class="preview-cover" hidden alt="Cover"><div id="previewContent"></div></article></section>
+</main>
+</div>
+<dialog id="confirmDialog"><h2 id="dialogTitle"></h2><p id="dialogText"></p><div id="actionError" role="alert"></div><p id="busyMessage" role="status"></p><div class="row"><button id="cancel">Cancel</button><span class="spacer"></span><button id="confirm" class="primary">Confirm</button></div></dialog>
+<dialog id="linkDialog"><h2>Add link</h2><label class="field-label" for="linkURL">HTTPS address</label><input id="linkURL" type="url" placeholder="https://example.com"><p id="linkError" role="alert"></p><div class="row"><button id="linkCancel">Cancel</button><span class="spacer"></span><button id="linkConfirm" class="primary">Insert link</button></div></dialog>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const REPO='/repos/tee-bee/college-chronicles', BRANCH='main', ROOT='public/', KEY='cc-author-studio-drafts-v2';
+const OWNER=37334928, REPO_ID=899777810, RESERVED=new Set(['index','archive','post','admin']);
+const SITE='https://college-chronicles.com/';
+let token='', posts=[], drafts={}, active='', original=null, cover='', bodyDirty=false, changed=false, busy=false, uploading=false, storageFailed=false, selection=null, timer=null, action=null;
+const dateFormat=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'});
+const dateToday=()=>displayDate(new Date());
+function displayDate(date){const parts=Object.fromEntries(dateFormat.formatToParts(new Date(date)).map(p=>[p.type,p.value]));return parts.year+'-'+parts.month+'-'+parts.day}
+function note(text='',error=false){$('notice').hidden=!text;$('notice').classList.toggle('error',error);$('notice').textContent=text}
+async function api(path,method='GET',body){
+ const response=await fetch('https://api.github.com'+path,{method,headers:{Authorization:'Bearer '+token,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28',...(body?{'Content-Type':'application/json'}:{})},body:body?JSON.stringify(body):undefined,cache:'no-store',credentials:'omit',redirect:'error'});
+ if(!response.ok){
+  const e=new Error(({401:'Your GitHub token is invalid or expired. Sign in again.',403:'GitHub denied the request. Check that your token has Contents read and write access to this repository.',404:'GitHub could not access the requested resource. Check the repository selection.',409:'The repository changed. Reopen the post and retry.',422:'GitHub rejected the change. Your draft is safe; refresh the post list before retrying.'})[response.status]||'GitHub request failed (HTTP '+response.status+').');e.status=response.status;throw e
+ }
+ return response.json();
+}
+function decode(x){return new TextDecoder('utf-8',{fatal:true}).decode(Uint8Array.from(atob(x.replace(/\s/g,'')),c=>c.charCodeAt(0)))}
+async function snapshot(){
+ const ref=await api(REPO+'/git/ref/heads/'+BRANCH), head=ref.object.sha;
+ const [commit,source]=await Promise.all([api(REPO+'/git/commits/'+head),api(REPO+'/contents/public/posts.json?ref='+encodeURIComponent(head))]);
+ const blob=source.content?source:await api(REPO+'/git/blobs/'+source.sha);
+ const list=JSON.parse(decode(blob.content));
+ if(!Array.isArray(list)||list.some(p=>!p||typeof p.slug!=='string'||typeof p.title!=='string'))throw Error('The post database has an unexpected format.');
+ return {head,tree:commit.tree.sha,list};
+}
+function sortPosts(list){return [...list].sort((a,b)=>new Date(b.date)-new Date(a.date))}
+function slugOf(title){return title.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').slice(0,90).replace(/^-|-$/g,'')}
+function imagePath(s){
+ if(typeof s!=='string'||!s)return '';
+ if(/^data:image\/(webp|png|jpeg);base64,[A-Za-z0-9+/=]+$/.test(s))return s;
+ try{const u=new URL(s,SITE);if(u.origin!==new URL(SITE).origin||u.search||u.hash||!/^\/[A-Za-z0-9_./ %-]+\.(png|jpe?g|webp|gif)$/i.test(u.pathname)||u.pathname.includes('/admin/'))return '';return u.pathname.slice(1)}catch{return ''}
+}
+function imgURL(s){return s.startsWith('data:')?s:'../'+s}
+function externalURL(s){
+ try{const u=new URL(s,SITE);return ['https:','http:'].includes(u.protocol)&&!u.username&&!u.password?u.href:''}catch{return ''}
+}
+// Parse in an inert template and rebuild a small allowlist. Never run article HTML in the studio.
+function clean(html,editor=false){
+ const template=document.createElement('template');template.innerHTML=html||'';
+ const out=document.createElement('div');
+ const allowed=new Set(['P','DIV','BR','B','STRONG','I','EM','U','S','STRIKE','H1','H2','H3','H4','H5','H6','UL','OL','LI','BLOCKQUOTE','HR','SPAN','A','IMG','CODE','PRE','SUB','SUP']);
+ const drop=new Set(['SCRIPT','STYLE','IFRAME','OBJECT','EMBED','LINK','META','NOSCRIPT','SVG','MATH','FORM','INPUT','BUTTON','TEMPLATE']);
+ function copy(node,parent){
+  if(node.nodeType===3){parent.append(document.createTextNode(node.textContent));return}
+  if(node.nodeType!==1||drop.has(node.tagName))return;
+  if(!allowed.has(node.tagName)){for(const child of node.childNodes)copy(child,parent);return}
+  const el=document.createElement(node.tagName.toLowerCase());
+  if(node.tagName==='IMG'){
+   const raw=node.getAttribute('src')||'';
+   const relative=raw.startsWith('../')?raw.slice(3):raw;
+   const path=imagePath(relative);if(!path)return;
+   el.setAttribute('src',editor?imgURL(path):path);el.alt=node.getAttribute('alt')||'';
+   const width=node.style.width;if(/^\d{1,3}%$/.test(width)&&parseInt(width)<=100)el.style.width=width;
+  }else if(node.tagName==='A'){
+   const url=externalURL(node.getAttribute('href')||'');if(url){el.setAttribute('href',url);el.setAttribute('rel','noopener noreferrer')}
+  }else if(node.tagName==='SPAN'){
+   const c=node.style.color;if(/^(red|green|blue|black|#[0-9a-f]{3,6}|rgb\(\d{1,3},\s*\d{1,3},\s*\d{1,3}\))$/i.test(c))el.style.color=c;
+  }
+  for(const child of node.childNodes)copy(child,el);parent.append(el)
+ }
+ for(const node of template.content.childNodes)copy(node,out);
+ return out.innerHTML;
+}
+function drawCover(){const src=imagePath(cover);$('coverPreview').hidden=!src;$('removeCover').hidden=!src;if(src)$('coverPreview').src=imgURL(src);else $('coverPreview').removeAttribute('src');$('coverLabel').textContent=src?(src.startsWith('data:')?'New image ready':src.split('/').pop()):'Optional · JPG, PNG or WebP'}
+function wordCount(){const n=$('body').innerText.trim().split(/\s+/).filter(Boolean).length;$('stats').textContent=n+' words · '+Math.max(1,Math.ceil(n/220))+' min read'}
+function draftData(){return {title:$('title').value,excerpt:$('excerpt').value,date:$('date').value,body:clean($('body').innerHTML),cover,original,bodyDirty,updated:Date.now()}}
+function persist(){try{localStorage.setItem(KEY,JSON.stringify(drafts));storageFailed=false;return true}catch{storageFailed=true;return false}}
+function save(silent=false){
+ if(!active||busy||(!changed&&silent))return !storageFailed;
+ const data=draftData();drafts[active]=data;const ok=persist();
+ $('status').textContent=ok?'Draft saved on this device':'Draft is in memory only — storage full or unavailable';
+ changed=false;drawLists();
+ if(!ok)note('Browser storage is full or unavailable. Keep this tab open until you publish; image-heavy drafts may exceed storage.',true);
+ return ok;
+}
+function queueSave(){changed=true;wordCount();$('status').textContent='Saving draft…';clearTimeout(timer);timer=setTimeout(()=>save(true),300)}
+function flush(){clearTimeout(timer);if(changed)save(true)}
+function showPreview(on){
+ $('compose').hidden=on;$('preview').hidden=!on;$('toggle').textContent=on?'Edit':'Preview';
+ if(!on)return;
+ $('previewTitle').textContent=$('title').value||'Untitled post';$('previewDate').textContent=$('date').value;
+ $('previewContent').innerHTML=clean($('body').innerHTML,true);
+ const src=imagePath(cover);$('previewCover').hidden=!src;if(src)$('previewCover').src=imgURL(src);else $('previewCover').removeAttribute('src');
+}
+function drawLists(){
+ const q=$('search').value.trim().toLowerCase();
+ function item(list,id,title,detail){
+  if(!title.toLowerCase().includes(q))return;
+  const b=document.createElement('button');b.className='item'+(id===active?' active':'');const name=document.createElement('span');name.textContent=title;const d=document.createElement('small');d.textContent=detail;b.append(name,d);b.onclick=()=>openPost(id);b.disabled=busy||uploading;list.append(b);
+ }
+ $('draftList').replaceChildren();$('postList').replaceChildren();
+ $('draftCount').textContent='('+Object.keys(drafts).length+')';$('postCount').textContent='('+posts.length+')';
+ for(const [id,d] of Object.entries(drafts).sort((a,b)=>b[1].updated-a[1].updated))item($('draftList'),id,d.title||'Untitled draft',d.original?'Unpublished changes':'Not published');
+ for(const p of sortPosts(posts))item($('postList'),'post:'+p.slug,p.title,displayDate(p.date));
+ if(!$('draftList').children.length){const x=document.createElement('small');x.textContent=q?'No matching drafts':'No local drafts';$('draftList').append(x)}
+ if(!$('postList').children.length){const x=document.createElement('small');x.textContent='No matching posts';$('postList').append(x)}
+}
+function openPost(id){
+ if(busy||uploading)return;flush();note();selection=null;active=id;
+ original=id.startsWith('post:')?posts.find(p=>p.slug===id.slice(5))||null:null;
+ const d=drafts[id];if(d?.original)original=d.original;
+ $('title').value=d?.title??original?.title??'';$('excerpt').value=d?.excerpt??original?.snippet??'';
+ $('date').value=d?.date??(original?displayDate(original.date):dateToday());
+ $('body').innerHTML=clean(d?.body??original?.content??'',true);
+ cover=d?.cover??original?.image??'';bodyDirty=d?.bodyDirty??false;changed=false;
+ $('kind').textContent=original?'Edit published post':'New post';$('publish').textContent=original?'Update post →':'Publish →';
+ $('live').hidden=$('removePost').hidden=!original;if(original)$('live').href='../'+encodeURIComponent(original.slug)+'.html';
+ $('status').textContent=d?'Local draft restored':'Signed in as @tee-bee';
+ showPreview(false);drawCover();wordCount();drawLists();
+}
+function newPost(){openPost('new:'+crypto.randomUUID());$('title').focus()}
+function lock(){
+ clearTimeout(timer);token='';posts=[];drafts={};active='';original=null;cover='';bodyDirty=false;changed=false;storageFailed=false;selection=null;action=null;
+ $('credential').value='';$('title').value='';$('excerpt').value='';$('date').value='';$('body').replaceChildren();$('previewContent').replaceChildren();$('previewTitle').textContent='';$('coverPreview').removeAttribute('src');$('previewCover').removeAttribute('src');
+ $('draftList').replaceChildren();$('postList').replaceChildren();$('search').value='';$('studio').hidden=$('signout').hidden=true;$('login').hidden=false;note();
+}
+$('signin').onclick=async()=>{
+ $('loginError').textContent='';const entered=$('credential').value.trim();$('credential').value='';
+ if(!entered.startsWith('github_pat_')){$('loginError').textContent='Use a fine-grained GitHub personal access token.';return}
+ $('signin').disabled=true;$('signin').textContent='Signing in…';token=entered;
+ try{
+  const user=await api('/user');if(user.id!==OWNER)throw Error('Access denied. Only the owner account @tee-bee can open the studio.');
+  const repo=await api(REPO);if(repo.id!==REPO_ID||repo.owner.id!==OWNER||repo.permissions?.push===false)throw Error('This credential does not have owner access to College Chronicles.');
+  posts=(await snapshot()).list;
+  try{const d=JSON.parse(localStorage.getItem(KEY)||'{}');drafts=d&&typeof d==='object'&&!Array.isArray(d)?d:{}}catch{drafts={}}
+  $('login').hidden=true;$('studio').hidden=$('signout').hidden=false;
+  const latest=Object.keys(drafts).sort((a,b)=>drafts[b].updated-drafts[a].updated)[0];if(latest)openPost(latest);else newPost();
+ }catch(e){lock();$('loginError').textContent=e.message}
+ finally{$('signin').disabled=false;$('signin').textContent='Open studio →'}
+};
+$('credential').onkeydown=e=>{if(e.key==='Enter'&&!$('signin').disabled)$('signin').click()};
+$('signout').onclick=()=>{if(!busy&&!uploading){flush();if(storageFailed&&!window.confirm('Some drafts could not be saved to this device. Signing out may lose them. Continue?'))return;lock()}};
+window.addEventListener('beforeunload',e=>{if(storageFailed||changed||uploading||busy){e.preventDefault();e.returnValue=''}});
+window.addEventListener('pagehide',()=>{if(!busy)flush();lock()});
+$('new').onclick=newPost;$('search').oninput=drawLists;
+for(const id of ['title','excerpt','date'])$(id).oninput=queueSave;
+$('body').oninput=()=>{bodyDirty=true;queueSave()};
+$('saveDraft').onclick=()=>save();
+$('toggle').onclick=()=>{flush();showPreview($('preview').hidden)};
+$('body').addEventListener('paste',e=>{e.preventDefault();document.execCommand('insertText',false,e.clipboardData.getData('text/plain'))});
+$('body').addEventListener('drop',e=>e.preventDefault());
+for(const id of ['body','previewContent'])$(id).addEventListener('click',e=>{if(e.target.closest('a'))e.preventDefault()});
+document.addEventListener('selectionchange',()=>{
+ const s=window.getSelection();if(s.rangeCount&&$('body').contains(s.anchorNode)&&$('body').contains(s.focusNode))selection=s.getRangeAt(0).cloneRange();
+});
+function restoreSelection(){const box=$('body');box.focus();const s=window.getSelection();s.removeAllRanges();if(selection&&box.contains(selection.commonAncestorContainer))s.addRange(selection);else{const range=document.createRange();range.selectNodeContents(box);range.collapse(false);s.addRange(range)}}
+$('format').addEventListener('mousedown',e=>{if(e.target.closest('button'))e.preventDefault()});
+$('format').addEventListener('click',e=>{const b=e.target.closest('[data-command]');if(!b)return;restoreSelection();document.execCommand(b.dataset.command,false,b.dataset.value||null);bodyDirty=true;queueSave()});
+$('link').onclick=()=>{$('linkURL').value='';$('linkError').textContent='';$('linkDialog').showModal()};
+$('linkCancel').onclick=()=>$('linkDialog').close();
+$('linkConfirm').onclick=()=>{
+ const url=externalURL($('linkURL').value.trim());
+ if(!url||!url.startsWith('https://')||!/^https:\/\//i.test($('linkURL').value.trim())){$('linkError').textContent='Enter a valid HTTPS address.';return}
+ $('linkDialog').close();restoreSelection();if(window.getSelection().isCollapsed){const a=document.createElement('a');a.href=url;a.textContent=url;document.execCommand('insertHTML',false,a.outerHTML)}else document.execCommand('createLink',false,url);
+ bodyDirty=true;queueSave();
+};
+async function resize(file){
+ if(!file||!['image/jpeg','image/png','image/webp'].includes(file.type)||file.size>20e6)throw Error('Choose a JPG, PNG or WebP under 20 MB.');
+ const bmp=await createImageBitmap(file),c=document.createElement('canvas'),scale=Math.min(1,1500/Math.max(bmp.width,bmp.height));c.width=Math.max(1,Math.round(bmp.width*scale));c.height=Math.max(1,Math.round(bmp.height*scale));c.getContext('2d').drawImage(bmp,0,0,c.width,c.height);bmp.close();
+ const data=c.toDataURL('image/webp',.82);if(!imagePath(data))throw Error('Image conversion failed.');return data
+}
+function setUploading(on){uploading=on;for(const id of ['chooseCover','removeCover','insertImage','publish','removePost','new','signout','discard','toggle'])$(id).disabled=on;drawLists()}
+$('chooseCover').onclick=()=>$('coverFile').click();$('insertImage').onclick=()=>$('inlineFile').click();
+$('removeCover').onclick=()=>{cover='';drawCover();queueSave()};
+for(const [id,isCover] of [['coverFile',true],['inlineFile',false]])$(id).onchange=async()=>{
+ const f=$(id).files[0];$(id).value='';if(!f)return;setUploading(true);
+ try{const data=await resize(f);if(!token)return;if(isCover){cover=data;drawCover()}else{restoreSelection();document.execCommand('insertImage',false,data);bodyDirty=true}queueSave()}catch(e){note(e.message,true)}finally{setUploading(false)}
+};
+$('discard').onclick=()=>{
+ if(!window.confirm('Discard this local draft? Published content will not change.'))return;
+ clearTimeout(timer);changed=false;delete drafts[active];persist();if(original)openPost('post:'+original.slug);else newPost();
+};
+function dialog(type,title,description){
+ action=type;$('dialogTitle').textContent=title;$('dialogText').textContent=description;$('actionError').textContent='';$('busyMessage').textContent='';
+ $('confirm').textContent=type==='delete'?'Delete post':original?'Update post':'Publish now';$('confirm').classList.toggle('danger',type==='delete');$('confirmDialog').showModal();
+}
+function setBusy(on){busy=on;$('cancel').disabled=$('confirm').disabled=on;$('signout').disabled=on;$('publish').disabled=on}
+$('cancel').onclick=()=>$('confirmDialog').close();$('confirmDialog').oncancel=e=>{if(busy)e.preventDefault()};
+$('publish').onclick=()=>{
+ flush();note();const title=$('title').value.trim(),date=$('date').value,slug=original?.slug||slugOf(title);
+ if(!title||!$('body').innerText.trim()&&!$('body').querySelector('img')||!date||date>dateToday()||!slug||RESERVED.has(slug)){showPreview(false);note('Enter a title, article, and a date no later than today. The title must produce a valid, non-reserved article address.',true);return}
+ if(!original&&posts.some(p=>p.slug.toLowerCase()===slug)){note('A post already uses this title’s address. Choose a different title.',true);return}
+ dialog('publish',original?'Update this post?':'Publish this post?',title+' will be published at /'+slug+'.html when GitHub Pages finishes rebuilding. Any attached images will be public.');
+};
+$('removePost').onclick=()=>{flush();if(original)dialog('delete','Delete this post?',original.title+' will disappear from the blog after deployment. Previous versions and uploaded images may remain in the public Git history.')};
+async function asset(path,entries){
+ if(!path||!path.startsWith('data:'))return path;
+ const m=path.match(/^data:image\/(webp|png|jpeg);base64,([A-Za-z0-9+/=]+)$/);if(!m)throw Error('An image has an invalid format.');
+ const name='uploads/'+crypto.randomUUID()+'.'+(m[1]==='jpeg'?'jpg':m[1]);
+ const blob=await api(REPO+'/git/blobs','POST',{content:m[2],encoding:'base64'});
+ entries.push({path:ROOT+name,mode:'100644',type:'blob',sha:blob.sha});return name;
+}
+async function newRecord(entries){
+ const title=$('title').value.trim(),d=$('date').value,slug=original?.slug||slugOf(title);
+ const record={...(original||{}),title,slug,date:original&&d===displayDate(original.date)?original.date:d+'T12:00:00Z',snippet:$('excerpt').value.trim()||$('body').innerText.trim().replace(/\s+/g,' ').slice(0,160)};
+ let html=original&&!bodyDirty?original.content:clean($('body').innerHTML);
+ if(bodyDirty||!original){
+  const template=document.createElement('template');template.innerHTML=html;
+  for(const img of template.content.querySelectorAll('img')){const path=img.getAttribute('src');if(path.startsWith('data:'))img.setAttribute('src',await asset(path,entries))}
+  html=template.innerHTML;
+ }
+ record.content=html;
+ if(cover)record.image=await asset(cover,entries);else delete record.image;
+ return record;
+}
+async function write(){
+ const state=await snapshot(),next=state.list.slice(),entries=[];
+ const index=original?next.findIndex(p=>p.slug===original.slug):-1;
+ if(original&&(index===-1||JSON.stringify(original)!==JSON.stringify(next[index])))throw Error('This post was changed or removed since your draft was opened. Your draft is safe. Save a copy of your text and reload before editing it again.');
+ let rec;
+ if(action==='delete')next.splice(index,1);
+ else{
+  const slug=original?.slug||slugOf($('title').value.trim());
+  if(!original&&next.some(p=>p.slug.toLowerCase()===slug))throw Error('That article address already exists. Check whether an earlier publishing attempt succeeded, or change the title.');
+  $('busyMessage').textContent='Preparing article and images…';
+  rec=await newRecord(entries);
+  if(original)next[index]=rec;else next.push(rec);
+ }
+ entries.push({path:ROOT+'posts.json',mode:'100644',type:'blob',content:JSON.stringify(next,null,4)+'\n'});
+ $('busyMessage').textContent='Committing changes…';
+ const tree=await api(REPO+'/git/trees','POST',{base_tree:state.tree,tree:entries});
+ const commit=await api(REPO+'/git/commits','POST',{message:(action==='delete'?'Delete ':original?'Update ':'Publish ')+(original?.title||rec.title),tree:tree.sha,parents:[state.head]});
+ // A non-force update prevents overwriting another editor's newer commit.
+ await api(REPO+'/git/refs/heads/'+BRANCH,'PATCH',{sha:commit.sha,force:false});
+ return {next,rec,commit:commit.sha};
+}
+$('confirm').onclick=async()=>{
+ if(busy||!token||!action)return;setBusy(true);$('actionError').textContent='';$('busyMessage').textContent='Checking the latest version…';
+ const deleted=action==='delete';
+ try{
+  const result=await write();posts=result.next;delete drafts[active];persist();changed=false;clearTimeout(timer);$('confirmDialog').close();setBusy(false);
+  if(deleted)newPost();else openPost('post:'+result.rec.slug);
+  note((deleted?'Post removed from the repository.':'Post committed to GitHub.')+' It will be live after the Pages deployment finishes.');
+  const link=document.createElement('a');link.textContent=' Check deployment ↗';link.href='https://github.com/tee-bee/college-chronicles/actions';link.target='_blank';link.rel='noopener noreferrer';$('notice').append(link);
+ }catch(e){$('actionError').textContent=e.message+' No draft was discarded. If the connection failed during publishing, check GitHub before retrying.';$('busyMessage').textContent=''}
+ finally{setBusy(false);$('busyMessage').textContent='';drawLists()}
+};
+</script>
+</body>
+</html>
