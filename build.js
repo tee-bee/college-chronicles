@@ -5,6 +5,7 @@
 // GitHub runs it on every push. To preview it yourself: node build.js, then open _site/.
 //
 // To add a post, edit public/posts.json and push, the same as always.
+// The About, Contact and Privacy pages come from pages/. One that still says TODO is left out.
 
 const fs = require('fs');
 const path = require('path');
@@ -17,7 +18,17 @@ const SITE_IMAGE = 'college-chronicles.png';
 
 const SOURCE = path.join(__dirname, 'public');
 const OUTPUT = path.join(__dirname, '_site');
-const RESERVED = ['index', 'archive', 'post'];
+const PAGES = path.join(__dirname, 'pages');
+
+// Tells Google which AdSense account this site belongs to. Must match public/ads.txt.
+const ADSENSE_ID = 'pub-7542447702171530';
+
+const INFO_PAGES = [
+  { file: 'about.html', title: 'About', description: 'Who writes College Chronicles, and why.' },
+  { file: 'contact.html', title: 'Contact', description: 'How to get in touch with College Chronicles.' },
+  { file: 'privacy.html', title: 'Privacy Policy', description: 'What College Chronicles collects when you visit, and who collects it.' },
+];
+const RESERVED = ['index', 'archive', 'post', 'about', 'contact', 'privacy'];
 
 // ---------- Helpers ----------
 
@@ -179,7 +190,60 @@ function oldLinkPage(html, posts) {
   return swap(html, 'post.html', TITLE, `<title>${SITE_NAME}</title>\n${tags}`);
 }
 
+function infoPage(html, page) {
+  const tags = previewTags({
+    title: `${page.title} - ${SITE_NAME}`, description: page.description, url: absolute(page.file),
+    image: SITE_IMAGE, type: 'website',
+  });
+  html = swap(html, 'post.html', TITLE, `<title>${page.title} - ${SITE_NAME}</title>\n${tags}`);
+  html = swap(html, 'post.html', '<h1 class="post-title" id="post-title"></h1>',
+    `<h1 class="post-title" id="post-title">${page.title}</h1>`);
+  html = swap(html, 'post.html', '<div class="post-date" id="post-date"></div>', '');
+  html = swap(html, 'post.html', RENDER_SCRIPT, '');
+  return swap(html, 'post.html', '<div class="post-content" id="post-content"></div>',
+    `<div class="post-content" id="post-content">${page.content}</div>`);
+}
+
+// Adds what every page shares: the AdSense tag, and links to the finished info pages.
+function withSharedParts(html, file, infoPages) {
+  html = swap(html, file, '<meta charset="UTF-8"/>',
+    `<meta charset="UTF-8"/>\n<meta name="google-adsense-account" content="ca-${ADSENSE_ID}">`);
+  if (infoPages.length === 0) return html;
+  const links = infoPages.map(page => `<a href="${page.file}">${page.title}</a>`);
+  const style = `<style>
+  .footer-links { margin-top: 20px; font-size: 0.9rem; }
+  .footer-links a { color: #555; margin: 0 10px; }
+</style>`;
+  html = swap(html, file, '</head>', `${style}\n</head>`);
+  const about = infoPages.find(page => page.file === 'about.html');
+  if (about) {
+    html = swap(html, file, /(?<=<a href="archive\.html">Archive<\/a>)(?=\s*<\/nav>)/, `\n      ${links[infoPages.indexOf(about)]}`);
+  }
+  return swap(html, file, '</footer>', `  <div class="footer-links">${links.join('')}</div>\n</footer>`);
+}
+
 // ---------- Build ----------
+
+function readInfoPages() {
+  const finished = INFO_PAGES
+    .map(page => ({ ...page, content: fs.readFileSync(path.join(PAGES, page.file), 'utf8') }))
+    .filter(page => {
+      if (!page.content.includes('TODO')) return true;
+      console.warn(`Left out ${page.file}, because pages/${page.file} still has a TODO in it.`);
+      return false;
+    });
+  // A finished page can't link to one that was left out.
+  const missing = INFO_PAGES.map(page => page.file).filter(file => !finished.some(page => page.file === file));
+  for (const page of finished) {
+    const dead = missing.find(file => page.content.includes(`href="${file}"`));
+    if (dead) throw new Error(`pages/${page.file} links to ${dead}, so finish pages/${dead} first.`);
+  }
+  return finished;
+}
+
+function checkAdsTxt(text) {
+  if (!text.includes(ADSENSE_ID)) throw new Error(`public/ads.txt doesn't have the ID from build.js in it: ${ADSENSE_ID}`);
+}
 
 function checkPosts(posts) {
   const seen = new Set();
@@ -202,18 +266,22 @@ function build() {
   const posts = JSON.parse(read('posts.json'));
   checkPosts(posts);
   posts.sort((a, b) => new Date(b.date) - new Date(a.date));
+  checkAdsTxt(read('ads.txt'));
+  const infoPages = readInfoPages();
 
   fs.rmSync(OUTPUT, { recursive: true, force: true });
   fs.cpSync(SOURCE, OUTPUT, { recursive: true });
   const write = (file, html) => fs.writeFileSync(path.join(OUTPUT, file), html);
+  const share = file => withSharedParts(read(file), file, infoPages);
 
-  const template = read('post.html');
-  write('index.html', homePage(read('index.html'), posts));
-  write('archive.html', archivePage(read('archive.html'), posts));
+  const template = share('post.html');
+  write('index.html', homePage(share('index.html'), posts));
+  write('archive.html', archivePage(share('archive.html'), posts));
   write('post.html', oldLinkPage(template, posts));
   posts.forEach(post => write(`${post.slug}.html`, postPage(template, post)));
+  infoPages.forEach(page => write(page.file, infoPage(template, page)));
 
-  console.log(`Built ${posts.length} post pages into _site/`);
+  console.log(`Built ${posts.length} post pages and ${infoPages.length} info pages into _site/`);
 }
 
 try {
