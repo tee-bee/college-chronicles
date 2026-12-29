@@ -89,6 +89,42 @@ const FADE_IN = `
     observer.observe(container);
   });`;
 
+// ---------- App policies ----------
+
+// Privacy policies for apps, kept in pages/ and linked from each app's store listing.
+// They cover the app, not this site.
+const APP_POLICIES = [
+  {
+    file: 'currently-privacy.html',
+    title: 'Privacy policy for Currently',
+    description: 'What the Currently app for Android keeps on your phone, and what leaves it when you search.',
+  },
+];
+
+function appPolicyPage(html, policy, content) {
+  const tags = previewTags({
+    title: policy.title, description: policy.description, url: absolute(policy.file), image: SITE_IMAGE, type: 'website',
+  });
+  html = swap(html, 'post.html', TITLE, `<title>${policy.title} - ${SITE_NAME}</title>\n${tags}`);
+  html = swap(html, 'post.html', '<h1 class="post-title" id="post-title"></h1>',
+    `<h1 class="post-title" id="post-title">${policy.title}</h1>`);
+  html = swap(html, 'post.html', '<div class="post-date" id="post-date"></div>', '');
+  html = swap(html, 'post.html', RENDER_SCRIPT, '');
+  return swap(html, 'post.html', '<div class="post-content" id="post-content"></div>',
+    `<div class="post-content" id="post-content" style="overflow-wrap:anywhere">${content}</div>`);
+}
+
+function buildAppPolicies() {
+  const template = fs.readFileSync(path.join(SOURCE, 'post.html'), 'utf8');
+  for (const policy of APP_POLICIES) {
+    const content = fs.readFileSync(path.join(__dirname, 'pages', policy.file), 'utf8');
+    const target = path.join(OUTPUT, policy.file);
+    if (fs.existsSync(target)) throw new Error(`Something else on the site already uses ${policy.file}. Give that post another slug.`);
+    fs.writeFileSync(target, appPolicyPage(template, policy, content));
+    console.log(`Built ${policy.file}`);
+  }
+}
+
 // ---------- Pages ----------
 
 function homePage(html, posts) {
@@ -218,6 +254,7 @@ function build() {
 
 try {
   build();
+  buildAppPolicies();
 } catch (err) {
   console.error(`Build stopped: ${err.message}`);
   process.exit(1);
